@@ -164,8 +164,6 @@ section+section{border-top:1px solid var(--border);}
 .badge-desc{font-family:var(--ff-body);font-size:0.65rem;color:var(--muted);line-height:1.5;}
 .badge-date{font-family:var(--ff-code);font-size:0.58rem;color:var(--bc,var(--green));margin-top:0.3rem;opacity:0.8;}
 .badge-progress{font-family:var(--ff-code);font-size:0.6rem;color:var(--muted2);margin-top:0.3rem;}
-
-/* locked progress bar */
 .badge-prog-bar{margin-top:0.5rem;height:3px;background:var(--muted2);border-radius:2px;overflow:hidden;}
 .badge-prog-fill{height:100%;background:var(--green);border-radius:2px;}
 
@@ -254,7 +252,6 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
 ::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px;}
 ::-webkit-scrollbar-thumb:hover{background:var(--green);}
 
-/* locked section title */
 .locked-section-title{font-family:var(--ff-body);font-size:0.68rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);margin-top:2rem;margin-bottom:1rem;display:flex;align-items:center;gap:0.6rem;}
 .locked-section-title::before{content:'';flex:1;height:1px;background:var(--border2);}
 .locked-section-title::after{content:'';flex:1;height:1px;background:var(--border2);}
@@ -356,7 +353,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
             <div class="tl"><span class="tout"><span class="tkey">location</span>: <span class="tstr">"Malawi 🌍"</span></span></div>
             <div class="tl" style="height:0.35rem"></div>
             <div class="tl"><span class="tp">└─$ </span><span class="tcmd">cat skills.txt</span></div>
-            <div class="tl"><span class="tout"><span class="tval">["API Security","IDOR","SSRF","XSS"]</span></span></div>
+            <div class="tl"><span class="tout"><span class="tval">["API Security","IDOR","SSRF","XSS","Critical CVEs"]</span></span></div>
             <div class="tl"><span class="tout"><span class="tval">["Mobile","Backend","Reverse Engineering","Source Review"]</span></span></div>
             <div class="tl" style="height:0.35rem"></div>
             <div class="tl"><span class="tp">└─$ </span><span class="tcursor"></span></div>
@@ -367,6 +364,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
   </div>
 </section>
 
+<!-- PLATFORMS -->
 <section id="platforms">
   <div class="wrap">
     <div class="sec-pre reveal"><span class="sec-num">01</span><span class="sec-slash">/</span><span class="sec-label-tag">platforms</span></div>
@@ -379,7 +377,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
         <div class="pcard-handle">@JUMAPETER736</div>
         <div class="pcard-stats">
           <div><div class="ps-n">10</div><div class="ps-l">Repositories</div></div>
-          <div><div class="ps-n">7,247</div><div class="ps-l">Contributions</div></div>
+          <div><div class="ps-n">7,101</div><div class="ps-l">Contributions</div></div>
           <div><div class="ps-n">3</div><div class="ps-l">Achievements</div></div>
         </div>
       </a>
@@ -389,9 +387,9 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
         <div class="pcard-name">Intigriti</div>
         <div class="pcard-handle">@jumapeter736</div>
         <div class="pcard-stats">
-          <div><div class="ps-n" style="color:var(--orange);text-shadow:0 0 15px rgba(255,107,53,0.35);">25</div><div class="ps-l">Valid</div></div>
+          <div><div class="ps-n" style="color:var(--orange);text-shadow:0 0 15px rgba(255,107,53,0.35);">28</div><div class="ps-l">Valid</div></div>
           <div><div class="ps-n" style="color:var(--orange);text-shadow:0 0 15px rgba(255,107,53,0.35);">76%</div><div class="ps-l">Valid Rate</div></div>
-          <div><div class="ps-n" style="color:var(--orange);text-shadow:0 0 15px rgba(255,107,53,0.35);">#806</div><div class="ps-l">Rank</div></div>
+          <div><div class="ps-n" style="color:var(--orange);text-shadow:0 0 15px rgba(255,107,53,0.35);">#725</div><div class="ps-l">Rank</div></div>
         </div>
       </a>
     </div>
@@ -407,9 +405,29 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
 
     <div class="badge-grid reveal">
 
-      <!-- 23 Oct 2026 — Platinum Finder (newest) -->
-      <div class="badge-card unlocked new-badge" style="--bc:#e5c100;">
+      <!-- NEW: Critical Hit — 7 Dec 2026 -->
+      <div class="badge-card unlocked new-badge" style="--bc:#ff2244;">
         <div class="badge-new-tag">NEW</div>
+        <div class="badge-icon">💀</div>
+        <div class="badge-info">
+          <div class="badge-name" style="color:#ff2244;">Critical Hit</div>
+          <div class="badge-desc">Valid submission with a critical severity</div>
+          <div class="badge-date" style="color:#ff2244;">Unlocked 7 Dec 2026</div>
+        </div>
+      </div>
+
+      <!-- Profile Pwner — 29 Oct 2026 -->
+      <div class="badge-card unlocked" style="--bc:#00ff88;">
+        <div class="badge-icon">🧑‍💻</div>
+        <div class="badge-info">
+          <div class="badge-name" style="color:#00ff88;">Profile Pwner</div>
+          <div class="badge-desc">Complete your profile</div>
+          <div class="badge-date" style="color:#00ff88;">Unlocked 29 Oct 2026</div>
+        </div>
+      </div>
+
+      <!-- Platinum Finder — 23 Oct 2026 -->
+      <div class="badge-card unlocked" style="--bc:#e5c100;">
         <div class="badge-icon">🏆</div>
         <div class="badge-info">
           <div class="badge-name" style="color:#e5c100;">Platinum Finder</div>
@@ -418,7 +436,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
         </div>
       </div>
 
-      <!-- 27 Sep 2026 — Low-Key Hunter -->
+      <!-- Low-Key Hunter — 27 Sep 2026 -->
       <div class="badge-card unlocked" style="--bc:#00d4ff;">
         <div class="badge-icon">🔍</div>
         <div class="badge-info">
@@ -428,7 +446,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
         </div>
       </div>
 
-      <!-- 4 Sep 2026 — Gold Finder -->
+      <!-- Gold Finder — 4 Sep 2026 -->
       <div class="badge-card unlocked" style="--bc:#ffd700;">
         <div class="badge-icon">🥈</div>
         <div class="badge-info">
@@ -438,7 +456,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
         </div>
       </div>
 
-      <!-- 4 Sep 2026 — First Payday -->
+      <!-- First Payday — 4 Sep 2026 -->
       <div class="badge-card unlocked" style="--bc:#22c55e;">
         <div class="badge-icon">💰</div>
         <div class="badge-info">
@@ -448,7 +466,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
         </div>
       </div>
 
-      <!-- 21 Aug 2026 — High Alert -->
+      <!-- High Alert — 21 Aug 2026 -->
       <div class="badge-card unlocked" style="--bc:#ff4444;">
         <div class="badge-icon">🚨</div>
         <div class="badge-info">
@@ -458,7 +476,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
         </div>
       </div>
 
-      <!-- 25 Jun 2026 — Silver Finder -->
+      <!-- Silver Finder — 25 Jun 2026 -->
       <div class="badge-card unlocked" style="--bc:#c0c0c0;">
         <div class="badge-icon">🥉</div>
         <div class="badge-info">
@@ -468,9 +486,9 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
         </div>
       </div>
 
-      <!-- 1 Jan 2026 — R007 Ch13f -->
+      <!-- R007 Ch13f — 1 Jan 2026 (no gold medal, using trophy) -->
       <div class="badge-card unlocked" style="--bc:var(--orange);">
-        <div class="badge-icon">🥇</div>
+        <div class="badge-icon">🏅</div>
         <div class="badge-info">
           <div class="badge-name">R007 Ch13f</div>
           <div class="badge-desc">Reached #1 on a program quarterly leaderboard</div>
@@ -478,9 +496,9 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
         </div>
       </div>
 
-      <!-- 1 Jan 2026 — Bug Baron -->
+      <!-- Bug Baron — 1 Jan 2026 -->
       <div class="badge-card unlocked" style="--bc:#cd7f32;">
-        <div class="badge-icon">🏅</div>
+        <div class="badge-icon">🎖️</div>
         <div class="badge-info">
           <div class="badge-name">Bug Baron</div>
           <div class="badge-desc">Reached top 10 on a program quarterly leaderboard</div>
@@ -488,7 +506,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
         </div>
       </div>
 
-      <!-- 30 Dec 2025 — The Web Slinger -->
+      <!-- The Web Slinger — 30 Dec 2025 -->
       <div class="badge-card unlocked" style="--bc:#8b5cf6;">
         <div class="badge-icon">🕷️</div>
         <div class="badge-info">
@@ -498,7 +516,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
         </div>
       </div>
 
-      <!-- 30 Dec 2025 — Impact Maker -->
+      <!-- Impact Maker — 30 Dec 2025 -->
       <div class="badge-card unlocked" style="--bc:#f59e0b;">
         <div class="badge-icon">💥</div>
         <div class="badge-info">
@@ -508,7 +526,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
         </div>
       </div>
 
-      <!-- 30 Dec 2025 — Bronze Finder (oldest) -->
+      <!-- Bronze Finder — 30 Dec 2025 -->
       <div class="badge-card unlocked" style="--bc:#a0522d;">
         <div class="badge-icon">🔰</div>
         <div class="badge-info">
@@ -519,10 +537,53 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
       </div>
 
     </div>
+
+    <!-- Locked -->
+    <div class="locked-section-title reveal">Locked — In Progress</div>
+    <div class="badge-grid reveal">
+      <div class="badge-card locked">
+        <div class="badge-icon">💎</div>
+        <div class="badge-info">
+          <div class="badge-name">Sapphire Seeker</div>
+          <div class="badge-desc">Reach 50 valid submissions</div>
+          <div class="badge-progress">28 / 50</div>
+          <div class="badge-prog-bar"><div class="badge-prog-fill" style="width:56%;"></div></div>
+        </div>
+      </div>
+      <div class="badge-card locked">
+        <div class="badge-icon">🔮</div>
+        <div class="badge-info">
+          <div class="badge-name">Amethyst Hunter</div>
+          <div class="badge-desc">Reach 100 valid submissions</div>
+          <div class="badge-progress">28 / 100</div>
+          <div class="badge-prog-bar"><div class="badge-prog-fill" style="width:28%;"></div></div>
+        </div>
+      </div>
+      <div class="badge-card locked">
+        <div class="badge-icon">❤️</div>
+        <div class="badge-info">
+          <div class="badge-name">Ruby Hunter</div>
+          <div class="badge-desc">Reach 250 valid submissions</div>
+          <div class="badge-progress">28 / 250</div>
+          <div class="badge-prog-bar"><div class="badge-prog-fill" style="width:11%;"></div></div>
+        </div>
+      </div>
+      <div class="badge-card locked">
+        <div class="badge-icon">🌿</div>
+        <div class="badge-info">
+          <div class="badge-name">Emerald Legend</div>
+          <div class="badge-desc">Reach 500 valid submissions</div>
+          <div class="badge-progress">28 / 500</div>
+          <div class="badge-prog-bar"><div class="badge-prog-fill" style="width:6%;"></div></div>
+        </div>
+      </div>
+    </div>
+
   </div>
 </section>
 
 
+<!-- RESEARCH -->
 <section id="research">
   <div class="wrap">
     <div class="sec-pre reveal"><span class="sec-num">03</span><span class="sec-slash">/</span><span class="sec-label-tag">research</span></div>
@@ -565,6 +626,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
 </section>
 
 
+<!-- PROJECTS -->
 <section id="projects">
   <div class="wrap">
     <div class="sec-pre reveal"><span class="sec-num">04</span><span class="sec-slash">/</span><span class="sec-label-tag">projects</span></div>
@@ -638,6 +700,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
 </section>
 
 
+<!-- SKILLS -->
 <section id="skills">
   <div class="wrap">
     <div class="sec-pre reveal"><span class="sec-num">05</span><span class="sec-slash">/</span><span class="sec-label-tag">skills</span></div>
@@ -661,7 +724,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
           <div class="skill-item">Source Code Review<span class="s-tag">Code</span></div>
           <div class="skill-item">Web Application Security<span class="s-tag">Web</span></div>
           <div class="skill-item">Bug Bounty Hunting<span class="s-tag">Intigriti</span></div>
-          <div class="skill-item">XSS / IDOR / SSRF<span class="s-tag">Web</span></div>
+          <div class="skill-item">XSS / IDOR / SSRF / Critical CVEs<span class="s-tag">Web</span></div>
         </div>
         <div class="st-col">
           <div class="st-col-title">Development</div>
@@ -682,6 +745,7 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;back
 </section>
 
 
+<!-- CONTACT -->
 <section id="contact">
   <div class="wrap">
     <div class="sec-pre reveal"><span class="sec-num">06</span><span class="sec-slash">/</span><span class="sec-label-tag">contact</span></div>
